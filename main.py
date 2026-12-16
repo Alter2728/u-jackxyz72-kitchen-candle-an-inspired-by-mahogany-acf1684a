@@ -14,7 +14,7 @@ All four public notes sit in a believable original blend at an 8% fragrance load
 import os
 from pathlib import Path
 
-ENTRY = 'Mahogany Teakwood, inspired-by kitchen candle (one 75 mm jar, 216 g pour)\nSoy wax 200 g. Fragrance 16 g: rich mahogany 6 g, black teakwood 5 g, dark oak 3 g, frosted lavender 2 g. Wick: CD-12, centred and held taut.\n1. Melt the wax in a jug over simmering water to 70 C; never leave it alone.\n2. Take off the heat, cool to 60 C, stir in the fragrance for 2 minutes.\n3. Pour slowly at 55 C, tap out bubbles, and leave undisturbed overnight.\n4. Cure 7-10 days before lighting so the scent settles.\nBurn safely: trim the wick to 5 mm, burn at most 4 hours, and never leave it unattended.'
+ENTRY = 'Mahogany Teakwood, inspired-by kitchen candle (one 75 mm jar, 216 g pour)\nSoy wax 200 g. Fragrance 16 g: rich mahogany 6 g, black teakwood 5 g, dark oak 3 g, frosted lavender 2 g. Wick: CD-12, centred and held taut.\n1. Melt the wax in a jug over simmering water to 70 C; never leave it alone.\n2. Take off the heat, cool to 60 C, stir in the fragrance for 2 minutes.\n3. Pour slowly at 55 C, tap out any bubbles, and leave undisturbed overnight.\n4. Cure 7-10 days before lighting so the scent settles.\nBurn safely: trim the wick to 5 mm, burn at most 4 hours, and never leave it unattended.'
 
 
 def check(text: str) -> None:

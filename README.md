@@ -10,11 +10,11 @@ An inspired-by Mahogany Teakwood kitchen candle: 200 g soy wax, 16 g fragrance, 
 > Soy wax 200 g. Fragrance 16 g: rich mahogany 6 g, black teakwood 5 g, dark oak 3 g, frosted lavender 2 g. Wick: CD-12, centred and held taut.
 > 1. Melt the wax in a jug over simmering water to 70 C; never leave it alone.
 > 2. Take off the heat, cool to 60 C, stir in the fragrance for 2 minutes.
-> 3. Pour slowly at 55 C, tap out bubbles, and leave undisturbed overnight.
+> 3. Pour slowly at 55 C, tap out any bubbles, and leave undisturbed overnight.
 > 4. Cure 7-10 days before lighting so the scent settles.
 > Burn safely: trim the wick to 5 mm, burn at most 4 hours, and never leave it unattended.
 
-584 characters (gate: 1–1000).
+588 characters (gate: 1–1000).
 
 ## Why it works
 
